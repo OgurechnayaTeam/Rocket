@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.5.11605.296 insiders
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Rocket", "Rocket.csproj", "{B227B1B0-F6D8-608E-1763-D6222EB93ABC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B227B1B0-F6D8-608E-1763-D6222EB93ABC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B227B1B0-F6D8-608E-1763-D6222EB93ABC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B227B1B0-F6D8-608E-1763-D6222EB93ABC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B227B1B0-F6D8-608E-1763-D6222EB93ABC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9CFA3F4D-77D5-4D6E-B497-CBBA30280E07}
+	EndGlobalSection
+EndGlobal
